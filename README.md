@@ -30,7 +30,6 @@ Impact figures are scenarios built on this data, not forecasts.
 | Folder | Contents |
 |---|---|
 | `01_Business_Understanding` | Business note (PowerPoint): context, goals, KPIs, hypotheses, approach |
-| `02_Excel` | Data validation workbook with Data Quality Checks and Data Quality Log |
 | `03_SQL` | MySQL script (schema, constraints, ingestion, views, validation, 14 analysis queries) and ER diagram |
 | `04_Python` | Jupyter notebook (cleaning, EDA, statistics) and its HTML export |
 | `05_Power_BI` | Power BI report with Executive and Marketing dashboards and city-level row-level security |
